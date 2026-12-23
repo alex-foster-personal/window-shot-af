@@ -1,0 +1,36 @@
+[project]
+name = "window-shot-af"
+version = "0.1.0"
+description = "CLI and MCP server that save a PNG of a macOS app window, chosen by bundle id"
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Alex Foster" }]
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.2,<3"]
+
+[project.scripts]
+window-shot-af = "window_shot_af.cli:main"
+
+[dependency-groups]
+dev = ["mypy>=1.11", "pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/window_shot_af"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+[tool.mypy]
+files = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

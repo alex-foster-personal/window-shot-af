@@ -1,0 +1,12 @@
+# Copy to ~/.config/window-shot-af/config.toml. Every setting is optional.
+
+# The hs command line tool, the same path on every Mac you capture.
+hs_path = "/Applications/Hammerspoon.app/Contents/Frameworks/hs/hs"
+
+# Images whose long edge is larger than this are shrunk (200 to 4000).
+max_px = 1600
+
+# Other Macs, reached with SSH. Delete this table to capture only this Mac.
+# The value is user@host or an alias from ~/.ssh/config.
+[hosts]
+studio = "user@studio.example.com"

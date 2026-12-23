@@ -4,6 +4,8 @@ A command line tool and MCP server that save a PNG of one macOS app window, chos
 
 Started Tue 20 Oct 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![Using a stand-in for Hammerspoon and a drawing of a made-up recipe app, the tool checks it is ready, saves that app's window as a picture, and shows what a coding agent would see.](docs/demo.svg)
+
 ## Requirements
 
 On each Mac you want to capture:
